@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "latin_name": "Canis lupus familiaris",
+        "name": "Rex",
+        "type": "MAMMAL",
+        "price": 120.0,
+        "is_sold": false
+    },
+    {
+        "id": 2,
+        "latin_name": "Felis catus",
+        "name": "Maza",
+        "type": "MAMMAL",
+        "price": 90.0,
+        "is_sold": false
+    },
+    {
+        "id": 3,
+        "latin_name": "Pogona vitticeps",
+        "name": "Spike",
+        "type": "REPTILE",
+        "price": 75.0,
+        "is_sold": false
+    },
+    {
+        "id": 4,
+        "latin_name": "Mesocricetus auratus",
+        "name": "Hammy",
+        "type": "RODENT",
+        "price": 15.0,
+        "is_sold": false
+    },
+    {
+        "id": 5,
+        "latin_name": "Python regius",
+        "name": "Monty",
+        "type": "REPTILE",
+        "price": 200.0,
+        "is_sold": false
+    },
+    {
+        "id": 6,
+        "latin_name": "Oryctolagus cuniculus",
+        "name": "Bubi",
+        "type": "MAMMAL",
+        "price": 35.0,
+        "is_sold": false
+    },
+    {
+        "id": 7,
+        "latin_name": "Chinchilla lanigera",
+        "name": "Pufi",
+        "type": "RODENT",
+        "price": 50.0,
+        "is_sold": false
+    }
+]
